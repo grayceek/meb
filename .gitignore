@@ -1,0 +1,11 @@
+# Dossiers à ignorer
+plugins/
+public/
+
+# Fichier de configuration Node
+.nvmrc
+
+# Fichier de configuration Vite
+vite.config.js
+# Fichiers de configuration de l'éditeur
+.vscode/
